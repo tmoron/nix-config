@@ -5,17 +5,17 @@
 
   wayland.windowManager.hyprland.settings = {
     monitor = [
-      { output = "DP-2"; mode = "1920x1080@60Hz"; position = "0x-1080"; scale="auto"; }
-	    { output = "HDMI-A-3"; mode = "1920x1080@60Hz"; position = "0x0"; scale = "auto"; }
-	    { output = "DP-3"; mode = "1920x1080@60.00Hz"; position = "1920x0"; scale =  "auto"; }
-	    { output = "HDMI-A-1"; mode = "1920x1080@60.00Hz"; position = "-1920x0"; scale = "auto"; }
+      { output = "desc:Dell Inc. DELL P2217H RH81R857449B"; mode = "1920x1080@60Hz"; position = "0x-1080"; scale="auto"; }
+	    { output = "desc:iiyama Corporation PLE2283H 1156183162032"; mode = "1920x1080@60Hz"; position = "0x0"; scale = "auto"; }
+	    { output = "desc:Ancor Communications Inc ASUS VP228 L9LMTF225219"; mode = "1920x1080@60.00Hz"; position = "1920x0"; scale =  "auto"; }
+	    { output = "desc:Philips Consumer Electronics Company PHL 247E6 ZQ01637004445"; mode = "1920x1080@60.00Hz"; position = "-1920x0"; scale = "auto"; }
     ];
 
 	  workspace_rule = [
-      { workspace = "2"; monitor = "DP-2";}
-	    { workspace = "1"; monitor = "HDMI-A-3"; default = true; }
-	    { workspace = "4"; monitor = "DP-3"; }
-	    { workspace = "3"; monitor = "HDMI-A-1"; }
+      { workspace = "2"; monitor = "desc:Dell Inc. DELL P2217H RH81R857449B";}
+	    { workspace = "1"; monitor = "desc:iiyama Corporation PLE2283H 1156183162032"; default = true; }
+	    { workspace = "4"; monitor = "desc:Ancor Communications Inc ASUS VP228 L9LMTF225219"; }
+	    { workspace = "3"; monitor = "desc:Philips Consumer Electronics Company PHL 247E6 ZQ01637004445"; }
 	  ];
 
 	  env = [
