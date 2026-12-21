@@ -46,6 +46,6 @@ make cleanup                     # garbage-collect generations
 
 ## Hosts
 
-NixOS configurations: `server`, `vbox`, `laptop`, `desktop`, `iso`.
-Home-manager configurations: `default`, `ft`, `laptop`, `desktop`, `server`.
-Secrets are managed with sops-nix: `sops secrets/secrets.yaml`.
+NixOS configurations: `server`, `vbox`, `laptop`, `desktop`, `iso`.  
+Home-manager configurations: `default`, `ft`, `laptop`, `desktop`, `server`.  
+Secrets are managed with sops-nix: `sops secrets/secrets.yaml`.  
