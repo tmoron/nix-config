@@ -6,7 +6,7 @@ if [[ -z $@ ]]; then
 	exit
 fi
 
-initial_prompt="contexte additionel: je suis tom, toutes les demandes seront pour moi donc si je demande une action ça sera pour des entitées a mon nom et dans ma chambre ex: allume la lumière devrais allumer Lumières Tom. tu a le droit de répondre avec 10 mots maximum les mots suivants seront coupés. fin du contexte additionel."
+initial_prompt="contexte additionel: je suis tom, toutes les demandes seront pour moi donc si je demande une action ça sera pour des entitées a mon nom et dans ma chambre ex: allume la lumière devrais allumer Lumières Tom. tu a le droit de répondre avec 10 mots maximum les mots suivants seront coupés. ne fais jamais d'actions qui ne sont pas explicitement demandées. fin du contexte additionel."
 prompt="$initial_prompt $*"
 
 token=$(cat "$HA_TOKEN_FILE")
